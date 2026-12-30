@@ -1,0 +1,4 @@
+[submodule "firmware"]
+	path = firmware
+	url = https://github.com/lanshuye123/pico-fido2.git
+	branch = usb-shield

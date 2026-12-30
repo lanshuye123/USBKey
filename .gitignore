@@ -1,0 +1,20 @@
+# Build output
+/firmware/build/
+/firmware/build-*/
+/firmware/build-generated/
+/dist/
+
+# Python / editor / OS noise
+__pycache__/
+*.pyc
+*.swp
+*.swo
+.DS_Store
+.vscode/
+.idea/
+
+# Local-only brand assets. Provide them through a config file instead; the
+# repository does not distribute any organisation mark or emblem.
+/config/local/
+/config/*.local.json
+

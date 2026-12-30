@@ -1,0 +1,13 @@
+{
+  "organization": "示例机构",
+  "product": "USB 安全令牌",
+  "tagline": "USB 安全令牌 · FIDO2 · CCID",
+  "link_page_title": "安全链路",
+  "usb_manufacturer": "DIY",
+  "usb_product": "USB Security Token",
+  "usb_vid": "0x1D50",
+  "usb_pid": "0x619B",
+  "emblem": null,
+  "font": "../firmware/assets/wqy-bitmap-song-monospaced-16px-square.ttf",
+  "extra_glyphs_file": "../firmware/assets/font-extra.txt"
+}
