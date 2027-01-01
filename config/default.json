@@ -8,6 +8,18 @@
   "usb_vid": "0x1D50",
   "usb_pid": "0x619B",
   "emblem": null,
+  "colors": {
+    "background": "#07090E",
+    "panel": "#0E141E",
+    "line": "#232F3F",
+    "accent": "#FDCF30",
+    "accent_dim": "#7E631C",
+    "danger": "#D22030",
+    "danger_dark": "#520E17",
+    "text": "#F4F1E8",
+    "muted": "#828FA0",
+    "success": "#54E09A"
+  },
   "font": "../firmware/assets/wqy-bitmap-song-monospaced-16px-square.ttf",
   "extra_glyphs_file": "../firmware/assets/font-extra.txt"
 }

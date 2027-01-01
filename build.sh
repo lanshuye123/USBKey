@@ -76,6 +76,12 @@ CMAKE_ARGS=(
     -DSHIELD_FORCE_CONFIRM=ON
     -DSHIELD_FORCE_CCID_CONFIRM=ON
     -DSHIELD_BRAND_CONFIG="$CONFIG"
+    # The brand config is authoritative when switching profiles; drop cached
+    # USB identity values left over from a previous brand build.
+    -U USB_PRODUCT_NAME
+    -U USB_MANUFACTURER_NAME
+    -U USB_VID
+    -U USB_PID
 )
 
 # Prefer an installed picotool.  Without this the SDK's Findpicotool tries to
